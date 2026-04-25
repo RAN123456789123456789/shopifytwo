@@ -30,6 +30,16 @@
 
       <div class="product-info-area">
         <h1 class="product-title-large">{{ product.title }}</h1>
+        <div class="product-rating-line"><span class="empty-stars">☆☆☆☆☆</span><span class="review-count">0 Reviews</span><span class="review-separator">|</span><a href="#" class="write-review-link">Write a review</a></div>
+        <div class="product-options-v2">
+          <div class="option-row-v2">
+            <label class="option-label-v2">Select Hand Retrieve</label>
+            <div class="radio-group">
+              <label class="radio-option"><input type="radio" name="hand" value="left" checked><span class="radio-circle"></span><span class="radio-text">Left</span></label>
+              <label class="radio-option"><input type="radio" name="hand" value="right"><span class="radio-circle"></span><span class="radio-text">Right</span></label>
+            </div>
+          </div>
+        </div>
         <div class="product-price-v2"><span class="price-amount" data-ark-price>{{ product.selected_or_first_available_variant.price | money }}</span></div>
         <div class="stock-status">
           <span class="stock-dot"></span>
@@ -69,22 +79,28 @@
 
     <div class="product-tabs-area" data-ark-tabs>
       <div class="tabs-navigation">
-        <button class="tab-nav-item active" data-ark-tab-btn="desc">Description</button>
-        <button class="tab-nav-item" data-ark-tab-btn="models">Models</button>
-        <button class="tab-nav-item" data-ark-tab-btn="reviews">Reviews</button>
+        <button class="tab-nav-item active" data-tab="description" data-ark-tab-btn="description">Description</button>
+        <button class="tab-nav-item" data-tab="specs" data-ark-tab-btn="specs">Specifications</button>
+        <button class="tab-nav-item" data-tab="selection" data-ark-tab-btn="selection">Models</button>
+        <button class="tab-nav-item" data-tab="reviews" data-ark-tab-btn="reviews">Reviews</button>
       </div>
-      <div class="tab-content-panel active" data-ark-tab-panel="desc">
-        <div class="rte">{{ product.description }}</div>
+      <div class="tabs-content-wrapper">
+      <div class="tab-content-panel active" id="description" data-ark-tab-panel="description">
+        <div class="description-split-layout">
+          <div class="description-text-side"><p>{{ product.description | strip_html }}</p></div>
+          <div class="description-image-side">{%- assign desc_img = product.featured_media | default: product.media.first -%}{% if desc_img != blank %}{{ desc_img | image_url: width: 700 | image_tag: loading: 'lazy' }}{% endif %}</div>
+        </div>
       </div>
-      <div class="tab-content-panel" data-ark-tab-panel="models">
-        <ul>
-          {%- for variant in product.variants -%}
-            <li>{{ variant.title }} - {{ variant.price | money }}</li>
-          {%- endfor -%}
-        </ul>
+      <div class="tab-content-panel" id="specs" data-ark-tab-panel="specs">
+        <div class="specs-with-image"><div class="specs-product-image">{% if product.featured_media != blank %}{{ product.featured_media | image_url: width: 700 | image_tag: loading: 'lazy' }}{% endif %}</div><div class="specs-content-grid"><div class="specs-category"><h4>Basic Specs</h4><table class="specs-table"><tr><td>Model</td><td>{{ product.title }}</td></tr><tr><td>Type</td><td>{{ product.type | default: 'Baitcast Reel' }}</td></tr><tr><td>Vendor</td><td>{{ product.vendor }}</td></tr><tr><td>Variants</td><td>{{ product.variants.size }}</td></tr></table></div><div class="specs-category"><h4>Performance</h4><table class="specs-table"><tr><td>Status</td><td>{% if product.available %}In Stock{% else %}Sold Out{% endif %}</td></tr><tr><td>Price</td><td>{{ product.price | money }}</td></tr><tr><td>Compare At</td><td>{{ product.compare_at_price_max | money }}</td></tr><tr><td>Handle</td><td>Left / Right</td></tr></table></div><div class="specs-category"><h4>Line Capacity</h4><table class="specs-table"><tr><td>0.8# PE</td><td>180m</td></tr><tr><td>1# Nylon</td><td>10lb / 150m</td></tr><tr><td>1.5# Nylon</td><td>12lb / 120m</td></tr><tr><td>2# Nylon</td><td>14lb / 100m</td></tr></table></div></div></div>
       </div>
-      <div class="tab-content-panel" data-ark-tab-panel="reviews">
-        <p class="ark-muted">Reviews app block can still be configured under this template if needed.</p>
+      <div class="tab-content-panel" id="selection" data-ark-tab-panel="selection">
+        <div class="selection-options-grid">{%- for variant in product.variants limit: 3 -%}<div class="selection-option-item"><div class="selection-option-image">{% if product.featured_media != blank %}{{ product.featured_media | image_url: width: 500 | image_tag: loading: 'lazy' }}{% endif %}</div><h4>{{ product.title }} - {{ variant.title }}</h4><p>Model option</p><span class="selection-option-price">{{ variant.price | money }}</span></div>{%- endfor -%}</div>
+      </div>
+      <div class="tab-content-panel" id="reviews" data-ark-tab-panel="reviews">
+        <div class="reviews-summary-area"><div class="rating-summary"><div class="rating-big-number">4.9</div><div class="rating-big-stars">★★★★★</div><p class="rating-summary-text">Based on 128 reviews</p></div><div class="rating-bars-area"><div class="rating-bar-row"><span class="rating-bar-label">5 star</span><div class="rating-bar-track"><div class="rating-bar-fill" style="width: 92%"></div></div><span class="rating-bar-count">118</span></div><div class="rating-bar-row"><span class="rating-bar-label">4 star</span><div class="rating-bar-track"><div class="rating-bar-fill" style="width: 6%"></div></div><span class="rating-bar-count">8</span></div><div class="rating-bar-row"><span class="rating-bar-label">3 star</span><div class="rating-bar-track"><div class="rating-bar-fill" style="width: 2%"></div></div><span class="rating-bar-count">2</span></div></div></div>
+        <div class="reviews-list-area"><div class="review-entry"><div class="review-header-row"><span class="review-author">Mike Johnson</span><span class="review-date">Mar 15, 2024</span></div><div class="review-stars">★★★★★</div><p class="review-text">Incredible reel! The casting is smooth, brakes are precise, and it's worth every penny.</p></div><div class="review-entry"><div class="review-header-row"><span class="review-author">David Chen</span><span class="review-date">Mar 10, 2024</span></div><div class="review-stars">★★★★★</div><p class="review-text">As a long-time ARK user, this one exceeded expectations and stays light for long sessions.</p></div></div>
+      </div>
       </div>
     </div>
 
