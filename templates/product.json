@@ -1,0 +1,9 @@
+{
+  "sections": {
+    "main": {
+      "type": "ark-product",
+      "settings": {}
+    }
+  },
+  "order": ["main"]
+}

@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GRAVITY 8 REEL - ARK</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Main Header -->
+    <header class="main-header">
+        <div class="container header-inner">
+            <div class="logo">
+                <a href="index.html">
+                    <span class="logo-text">ARK</span>
+                </a>
+            </div>
+            
+            <nav class="main-nav">
+                <a href="index.html">RODS</a>
+                <a href="index.html">REELS</a>
+                <a href="index.html">ACCESSORIES</a>
+            </nav>
+            
+            <div class="header-actions">
+                <a href="#" class="action-btn search-btn">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.35-4.35"></path>
+                    </svg>
+                </a>
+                <a href="#" class="action-btn user-btn">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="12" cy="7" r="4"></circle>
+                    </svg>
+                </a>
+                <a href="#" class="action-btn cart-btn">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6 6h15l-1.5 9h-12z"></path>
+                        <circle cx="9" cy="20" r="1"></circle>
+                        <circle cx="18" cy="20" r="1"></circle>
+                        <path d="M6 6 5 3H2"></path>
+                    </svg>
+                    <span class="cart-badge">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Product Page -->
+    <section class="product-page">
+        <div class="container">
+            <!-- Breadcrumb -->
+            <div class="breadcrumb-nav">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <a href="#">Reels</a>
+                <span>/</span>
+                <span>GRAVITY 8 REEL</span>
+            </div>
+
+            <!-- Product Main -->
+            <div class="product-detail-grid">
+                <!-- Product Gallery -->
+                <div class="product-gallery-area">
+                    <h2 class="gallery-title">GRAVITY 8 REEL</h2>
+                    <div class="gallery-main-image">
+                        <img src="https://images.unsplash.com/photo-1619365061462-177edcb36271?w=800&q=80" alt="GRAVITY 8 REEL" id="mainProductImage">
+                    </div>
+                    <div class="gallery-thumbnails-row">
+                        <div class="gallery-thumb active" data-src="https://images.unsplash.com/photo-1619365061462-177edcb36271?w=800&q=80">
+                            <img src="https://images.unsplash.com/photo-1619365061462-177edcb36271?w=200&q=80" alt="View 1">
+                        </div>
+                        <div class="gallery-thumb" data-src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800&q=80">
+                            <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=200&q=80" alt="View 2">
+                        </div>
+                        <div class="gallery-thumb" data-src="https://images.unsplash.com/photo-1575540326855-7117657c33f3?w=800&q=80">
+                            <img src="https://images.unsplash.com/photo-1575540326855-7117657c33f3?w=200&q=80" alt="View 3">
+                        </div>
+                        <div class="gallery-thumb" data-src="https://images.unsplash.com/photo-1516967124798-10656f7dca28?w=800&q=80">
+                            <img src="https://images.unsplash.com/photo-1516967124798-10656f7dca28?w=200&q=80" alt="View 4">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Info -->
+                <div class="product-info-area">
+                    <h1 class="product-title-large">GRAVITY 8 REEL</h1>
+                    
+                    <div class="product-rating-line">
+                        <span class="empty-stars">☆☆☆☆☆</span>
+                        <span class="review-count">0 Reviews</span>
+                        <span class="review-separator">|</span>
+                        <a href="#" class="write-review-link">Write a review</a>
+                    </div>
+
+                    <div class="product-options-v2">
+                        <div class="option-row-v2">
+                            <label class="option-label-v2">Select Hand Retrieve</label>
+                            <div class="radio-group">
+                                <label class="radio-option">
+                                    <input type="radio" name="hand" value="left" checked>
+                                    <span class="radio-circle"></span>
+                                    <span class="radio-text">Left</span>
+                                </label>
+                                <label class="radio-option">
+                                    <input type="radio" name="hand" value="right">
+                                    <span class="radio-circle"></span>
+                                    <span class="radio-text">Right</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="option-row-v2">
+                            <label class="option-label-v2">Select Gear Ratio</label>
+                            <div class="select-wrapper">
+                                <select class="custom-select">
+                                    <option value="" disabled selected>PLEASE CHOOSE...</option>
+                                    <option value="6.4">6.4:1</option>
+                                    <option value="7.1">7.1:1</option>
+                                    <option value="8.1">8.1:1</option>
+                                </select>
+                                <span class="select-arrow">▼</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="stock-status">
+                        <span class="stock-dot"></span>
+                        In stock, ready to ship
+                    </div>
+
+                    <div class="product-price-v2">
+                        <span class="price-currency">US$</span>
+                        <span class="price-amount">279.99</span>
+                    </div>
+
+                    <div class="product-actions-v2">
+                        <div class="qty-selector-v2">
+                            <button class="qty-btn-v2 minus">-</button>
+                            <input type="number" value="1" min="1" max="10" class="qty-input-v2">
+                            <button class="qty-btn-v2 plus">+</button>
+                        </div>
+                        <button class="btn-add-cart-v2 add-to-cart-btn">ADD TO CART</button>
+                        <button class="btn-buy-now-v2">BUY NOW</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Tabs -->
+            <div class="product-tabs-area">
+                <div class="tabs-navigation">
+                    <button class="tab-nav-item active" data-tab="description">Description</button>
+                    <button class="tab-nav-item" data-tab="specs">Specifications</button>
+                    <button class="tab-nav-item" data-tab="selection">Models</button>
+                    <button class="tab-nav-item" data-tab="reviews">Reviews</button>
+                </div>
+
+                <div class="tabs-content-wrapper">
+                    <!-- Description Tab -->
+                    <div class="tab-content-panel active" id="description">
+                        <div class="description-split-layout">
+                            <div class="description-text-side">
+                                <p>ARK's new flagship. It features everything from G7 and the weight has been reduced to only 6.3oz but maintained the same durability. Features: Gravity Control Brake System (Patented), Reinforced Brass Gear, Cone Shaped Line Guide, Hyper Smooth Transmission, Feather Light Spool, Aluminum Alloy Frame, Floating Cast Spool, C' Force Drag, Carbon Side Plate</p>
+                            </div>
+                            <div class="description-image-side">
+                                <img src="https://images.unsplash.com/photo-1619365061462-177edcb36271?w=500&q=80" alt="GRAVITY 8 REEL">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Specs Tab -->
+                    <div class="tab-content-panel" id="specs">
+                        <div class="specs-with-image">
+                            <div class="specs-product-image">
+                                <img src="https://images.unsplash.com/photo-1619365061462-177edcb36271?w=500&q=80" alt="Reel Detail">
+                            </div>
+                            <div class="specs-content-grid">
+                                <div class="specs-category">
+                                    <h4>Basic Specs</h4>
+                                    <table class="specs-table">
+                                        <tr><td>Model</td><td>Gravity 8</td></tr>
+                                        <tr><td>Type</td><td>Baitcast Reel</td></tr>
+                                        <tr><td>Material</td><td>Aerospace Aluminum</td></tr>
+                                        <tr><td>Weight</td><td>195g</td></tr>
+                                    </table>
+                                </div>
+                                <div class="specs-category">
+                                    <h4>Performance</h4>
+                                    <table class="specs-table">
+                                        <tr><td>Bearings</td><td>7+1</td></tr>
+                                        <tr><td>Gear Ratio</td><td>6.4:1 / 7.1:1 / 8.1:1</td></tr>
+                                        <tr><td>Brake System</td><td>Magnetic (25 levels)</td></tr>
+                                        <tr><td>Max Drag</td><td>8kg</td></tr>
+                                    </table>
+                                </div>
+                                <div class="specs-category">
+                                    <h4>Line Capacity</h4>
+                                    <table class="specs-table">
+                                        <tr><td>0.8# PE</td><td>180m</td></tr>
+                                        <tr><td>1# Nylon</td><td>10lb / 150m</td></tr>
+                                        <tr><td>1.5# Nylon</td><td>12lb / 120m</td></tr>
+                                        <tr><td>2# Nylon</td><td>14lb / 100m</td></tr>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Selection Tab -->
+                    <div class="tab-content-panel" id="selection">
+                        <div class="selection-options-grid">
+                            <div class="selection-option-item">
+                                <div class="selection-option-image">
+                                    <img src="https://images.unsplash.com/photo-1619365061462-177edcb36271?w=300&q=80" alt="Gravity 8">
+                                </div>
+                                <h4>Gravity 8 - 6.4:1</h4>
+                                <p>Standard speed for versatile fishing</p>
+                                <span class="selection-option-price">$129.99</span>
+                            </div>
+                            <div class="selection-option-item">
+                                <div class="selection-option-image">
+                                    <img src="https://images.unsplash.com/photo-1619365061462-177edcb36271?w=300&q=80" alt="Gravity 8">
+                                </div>
+                                <h4>Gravity 8 - 7.1:1</h4>
+                                <p>Fast retrieval for active fishing</p>
+                                <span class="selection-option-price">$129.99</span>
+                            </div>
+                            <div class="selection-option-item">
+                                <div class="selection-option-image">
+                                    <img src="https://images.unsplash.com/photo-1619365061462-177edcb36271?w=300&q=80" alt="Gravity 8">
+                                </div>
+                                <h4>Gravity 8 - 8.1:1</h4>
+                                <p>Ultra-fast for tournament fishing</p>
+                                <span class="selection-option-price">$139.99</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Reviews Tab -->
+                    <div class="tab-content-panel" id="reviews">
+                        <div class="reviews-summary-area">
+                            <div class="rating-summary">
+                                <div class="rating-big-number">4.9</div>
+                                <div class="rating-big-stars">★★★★★</div>
+                                <p class="rating-summary-text">Based on 128 reviews</p>
+                            </div>
+                            <div class="rating-bars-area">
+                                <div class="rating-bar-row">
+                                    <span class="rating-bar-label">5 star</span>
+                                    <div class="rating-bar-track"><div class="rating-bar-fill" style="width: 92%"></div></div>
+                                    <span class="rating-bar-count">118</span>
+                                </div>
+                                <div class="rating-bar-row">
+                                    <span class="rating-bar-label">4 star</span>
+                                    <div class="rating-bar-track"><div class="rating-bar-fill" style="width: 6%"></div></div>
+                                    <span class="rating-bar-count">8</span>
+                                </div>
+                                <div class="rating-bar-row">
+                                    <span class="rating-bar-label">3 star</span>
+                                    <div class="rating-bar-track"><div class="rating-bar-fill" style="width: 2%"></div></div>
+                                    <span class="rating-bar-count">2</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="reviews-list-area">
+                            <div class="review-entry">
+                                <div class="review-header-row">
+                                    <span class="review-author">Mike Johnson</span>
+                                    <span class="review-date">Mar 15, 2024</span>
+                                </div>
+                                <div class="review-stars">★★★★★</div>
+                                <p class="review-text">Incredible reel! The casting is smooth, brakes are precise, and it's worth every penny. Already caught several trophy bass with it.</p>
+                            </div>
+                            <div class="review-entry">
+                                <div class="review-header-row">
+                                    <span class="review-author">David Chen</span>
+                                    <span class="review-date">Mar 10, 2024</span>
+                                </div>
+                                <div class="review-stars">★★★★★</div>
+                                <p class="review-text">As a long-time ARK user, the Gravity 8 exceeded my expectations. The lightweight design means less fatigue during long fishing sessions.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Related Products -->
+            <div class="related-products-section">
+                <h3 class="related-products-title">You May Also Like</h3>
+                <div class="products-row">
+                    <div class="product-item">
+                        <div class="product-image-box">
+                            <img src="https://images.unsplash.com/photo-1516967124798-10656f7dca28?w=400&q=80" alt="ARK Rod">
+                        </div>
+                        <h3 class="product-item-name">ARK Pro Casting Rod</h3>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image-box">
+                            <img src="https://images.unsplash.com/photo-1561419625-dc17467b9955?w=400&q=80" alt="Lure Set">
+                        </div>
+                        <h3 class="product-item-name">Premium Lure Set</h3>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image-box">
+                            <img src="https://images.unsplash.com/photo-1571152316337-b35c2c7d1c76?w=400&q=80" alt="Fishing Line">
+                        </div>
+                        <h3 class="product-item-name">ARK Braided Line</h3>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image-box">
+                            <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=400&q=80" alt="Reel Case">
+                        </div>
+                        <h3 class="product-item-name">Reel Protective Case</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-main">
+            <div class="container">
+                <div class="footer-columns">
+                    <div class="footer-col">
+                        <ul class="footer-links">
+                            <li><a href="#">Home</a></li>
+                            <li><a href="#">Contact Us</a></li>
+                            <li><a href="#">Dealer Registration</a></li>
+                            <li><a href="#">Catalogs & Brand Assets</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <ul class="footer-links">
+                            <li><a href="#">Policies</a></li>
+                            <li><a href="#">Warranty</a></li>
+                            <li><a href="#">Discount Program</a></li>
+                            <li><a href="#">Affiliate Program</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col newsletter-col">
+                        <h4 class="footer-title">NEWSLETTER SIGN UP</h4>
+                        <p class="footer-text">Subscribe to get special offers, new product launch, free giveaways, events and more.</p>
+                        <div class="email-signup">
+                            <input type="email" placeholder="Enter your email">
+                            <button type="submit">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="social-icons-row">
+                            <a href="https://www.instagram.com" target="_blank" rel="noopener" aria-label="Instagram">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <rect x="2" y="2" width="20" height="20" rx="5"/>
+                                    <circle cx="12" cy="12" r="4"/>
+                                    <circle cx="18" cy="6" r="1"/>
+                                </svg>
+                            </a>
+                            <a href="https://www.facebook.com" target="_blank" rel="noopener" aria-label="Facebook">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                                </svg>
+                            </a>
+                            <a href="https://www.youtube.com" target="_blank" rel="noopener" aria-label="YouTube">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                                </svg>
+                            </a>
+                            <a href="https://www.tiktok.com" target="_blank" rel="noopener" aria-label="TikTok">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <div class="country-selector">
+                        <span class="flag-icon">🇺🇸</span>
+                        <span class="country-text">United States (USD $)</span>
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M6 9l6 6 6-6"/>
+                        </svg>
+                    </div>
+                    <div class="footer-credits">
+                        <p class="copyright-text">© 2026 ARKFishing All Rights Reserved</p>
+                        <p class="powered-by">Powered by Shopify</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

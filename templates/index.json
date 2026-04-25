@@ -1,0 +1,33 @@
+{
+  "sections": {
+    "main": {
+      "type": "ark-homepage",
+      "blocks": {
+        "category_1": {
+          "type": "category",
+          "settings": {
+            "title": "RODS",
+            "subtitle": "钓竿系列"
+          }
+        },
+        "category_2": {
+          "type": "category",
+          "settings": {
+            "title": "CASTING REEL",
+            "subtitle": "水滴轮系列"
+          }
+        },
+        "category_3": {
+          "type": "category",
+          "settings": {
+            "title": "SPINNING REEL",
+            "subtitle": "纺车轮系列"
+          }
+        }
+      },
+      "block_order": ["category_1", "category_2", "category_3"],
+      "settings": {}
+    }
+  },
+  "order": ["main"]
+}

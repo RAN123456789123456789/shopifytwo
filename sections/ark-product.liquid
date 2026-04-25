@@ -1,0 +1,124 @@
+{{ 'ark-custom.css' | asset_url | stylesheet_tag }}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<div class="ark-custom">
+  <div class="container">
+    <div class="breadcrumb-nav">
+      <a href="{{ routes.root_url }}">Home</a>
+      <span>/</span>
+      <span>{{ product.title }}</span>
+    </div>
+
+    <div class="product-detail-grid">
+      <div class="product-gallery-area" data-ark-gallery>
+        {%- assign first_media = product.featured_media | default: product.media.first -%}
+        <h2 class="gallery-title">{{ product.title }}</h2>
+        <div class="gallery-main-image">
+          {%- if first_media != blank -%}
+            {{ first_media | image_url: width: 1400 | image_tag: loading: 'lazy', alt: product.title, id: 'mainProductImage' }}
+          {%- endif -%}
+        </div>
+        <div class="gallery-thumbnails-row">
+          {%- for media in product.media limit: 4 -%}
+            <div class="gallery-thumb {% if forloop.first %}active{% endif %}" data-src="{{ media | image_url: width: 1400 }}">
+              {{ media | image_url: width: 320 | image_tag: loading: 'lazy', alt: product.title }}
+            </div>
+          {%- endfor -%}
+        </div>
+      </div>
+
+      <div class="product-info-area">
+        <h1 class="product-title-large">{{ product.title }}</h1>
+        <div class="product-price-v2"><span class="price-amount" data-ark-price>{{ product.selected_or_first_available_variant.price | money }}</span></div>
+        <div class="stock-status">
+          <span class="stock-dot"></span>
+          {%- if product.selected_or_first_available_variant.available -%}
+            In stock, ready to ship
+          {%- else -%}
+            Sold out
+          {%- endif -%}
+        </div>
+
+        <div data-ark-product-form>
+          <div class="option-row-v2">
+            <label class="option-label-v2" for="ark-variant-select-{{ section.id }}">Model</label>
+            <div class="select-wrapper">
+            <select id="ark-variant-select-{{ section.id }}" class="custom-select" data-ark-variant-select>
+              {%- for variant in product.variants -%}
+                <option value="{{ variant.id }}" data-price="{{ variant.price | money }}" {% if variant == product.selected_or_first_available_variant %}selected{% endif %}>
+                  {{ variant.title }}
+                </option>
+              {%- endfor -%}
+            </select>
+            </div>
+          </div>
+
+          <div class="product-actions-v2">
+            <div class="qty-selector-v2">
+              <button type="button" class="qty-btn-v2 minus" data-ark-qty-minus>-</button>
+              <input type="number" min="1" value="1" class="qty-input-v2" data-ark-qty>
+              <button type="button" class="qty-btn-v2 plus" data-ark-qty-plus>+</button>
+            </div>
+            <button type="button" class="btn-add-cart-v2 add-to-cart-btn" data-ark-add>ADD TO CART</button>
+            <button type="button" class="btn-buy-now-v2" data-ark-buy>BUY NOW</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-tabs-area" data-ark-tabs>
+      <div class="tabs-navigation">
+        <button class="tab-nav-item active" data-ark-tab-btn="desc">Description</button>
+        <button class="tab-nav-item" data-ark-tab-btn="models">Models</button>
+        <button class="tab-nav-item" data-ark-tab-btn="reviews">Reviews</button>
+      </div>
+      <div class="tab-content-panel active" data-ark-tab-panel="desc">
+        <div class="rte">{{ product.description }}</div>
+      </div>
+      <div class="tab-content-panel" data-ark-tab-panel="models">
+        <ul>
+          {%- for variant in product.variants -%}
+            <li>{{ variant.title }} - {{ variant.price | money }}</li>
+          {%- endfor -%}
+        </ul>
+      </div>
+      <div class="tab-content-panel" data-ark-tab-panel="reviews">
+        <p class="ark-muted">Reviews app block can still be configured under this template if needed.</p>
+      </div>
+    </div>
+
+    {%- assign rel_collection = product.collections.first -%}
+    {%- if rel_collection != blank -%}
+      <section class="related-products-section">
+        <h3 class="related-products-title">You May Also Like</h3>
+        <div class="products-row">
+          {%- for rel_product in rel_collection.products limit: 4 -%}
+            {%- if rel_product.id != product.id -%}
+              <a class="product-item" href="{{ rel_product.url }}">
+                <div class="product-image-box">
+                  {%- if rel_product.featured_media != blank -%}
+                    {{ rel_product.featured_media | image_url: width: 700 | image_tag: loading: 'lazy', alt: rel_product.title }}
+                  {%- endif -%}
+                </div>
+                <h3 class="product-item-name">{{ rel_product.title }}</h3>
+              </a>
+            {%- endif -%}
+          {%- endfor -%}
+        </div>
+      </section>
+    {%- endif -%}
+  </div>
+</div>
+
+<script src="{{ 'ark-custom.js' | asset_url }}" defer="defer"></script>
+
+{% schema %}
+{
+  "name": "ARK Product",
+  "settings": [],
+  "presets": [
+    { "name": "ARK Product" }
+  ]
+}
+{% endschema %}
